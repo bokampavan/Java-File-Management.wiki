@@ -1,3 +1,22 @@
+# Reader (abstract)
+
+```
+Reader (abstract)
+├── BufferedReader
+├── InputStreamReader
+│   └── FileReader
+├── CharArrayReader
+└── StringReader
+```
+
+📘 **Notes**:
+- **Reader** is the abstract base class for all character stream readers.
+- **BufferedReader** adds efficient buffering and `readLine()`.
+- **InputStreamReader** bridges byte streams to character streams.
+- **FileReader** is a subclass using the default charset.
+- **CharArrayReader** reads from a `char[]` array.
+- **StringReader** reads directly from a `String`.
+
 ## 🔷 Java Character Reader Hierarchy (up to `CharArrayReader`)
 
 | Class               | Type      | Example of Construction                                                | Common Methods to Read                      |
